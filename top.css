@@ -1,0 +1,128 @@
+        *{
+           margin: 0;
+           padding: 0;
+        }
+
+        body{
+            height:800px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        button{
+        height:30px;
+        width:100px;
+        background-color: rgb(0, 152, 15);
+        border-radius: 10px;
+        font-size: 18px;
+        border: none;
+        outline: none;
+        }
+        button a{
+            text-decoration: none;
+            color:rgb(255, 255, 255);
+        }
+        #san_ppup{
+            height:200px;
+            width:300px;
+            position: absolute;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0px 1px 3px 0px grey;
+            top:-400px;
+            transition: 1s all ease;
+            border-radius: 10px;
+        }
+       
+        #can{
+          height:30px;
+          width:100px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin: 20px 0px 0px 20px;
+          border-radius: 10px;
+          font-size: 20px;
+        }
+        #can a{
+            text-decoration: none;
+            color:rgb(0, 0, 0);
+        }
+        #cross{
+         height:30px;
+          width:25%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin: -29px 0px 0px 180px;
+         /* background-color: rgb(5, 109, 246); */
+          border-radius: 10px; 
+          font-size: 30px;
+        }
+        #cross a{
+            color: rgb(255, 0, 0);
+        }
+
+        table{
+            margin: 10px 0px 0px 0px;
+            width: 300px;
+        }
+
+        th{
+            background-color: rgb(2, 175, 42);
+            color: rgb(255, 255, 255);
+            height: 30px;
+        }
+        tr{
+           height: 22px;
+        }
+   
+ #san_ppup1{
+            height:200px;
+            width:300px;
+            position: absolute;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0px 1px 3px 0px grey;
+            top:-400px;
+            transition: 1s all ease;
+            border-radius: 10px;
+        }
+   #san_ppup3{
+            height:200px;
+            width:300px;
+            position: absolute;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0px 1px 3px 0px grey;
+            top:-400px;
+            transition: 1s all ease;
+            border-radius: 10px;
+        } 
+        #san_ppup4{
+            height:200px;
+            width:300px;
+            position: absolute;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0px 1px 3px 0px grey;
+            top:-400px;
+            transition: 1s all ease;
+            border-radius: 10px;
+        } 
+           #san_ppup5{
+            height:200px;
+            width:300px;
+            position: absolute;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0px 1px 3px 0px grey;
+            top:-400px;
+            transition: 1s all ease;
+            border-radius: 10px;
+        } 
+           #san_ppup6{
+            height:200px;
+            width:300px;
+            position: absolute;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0px 1px 3px 0px grey;
+            top:-400px;
+            transition: 1s all ease;
+            border-radius: 10px;
+        } 
